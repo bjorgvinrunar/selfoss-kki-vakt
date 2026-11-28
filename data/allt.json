@@ -598,14 +598,17 @@
           "heimaId": "4615465",
           "gestir": "Selfoss",
           "gestaId": "4765539",
-          "urslit": "",
-          "heimaStig": null,
-          "gestaStig": null,
-          "leikinn": false,
+          "urslit": "50 : 67",
+          "heimaStig": 50,
+          "gestaStig": 67,
+          "leikinn": true,
           "vollur": "Blue-höllin",
           "slod": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=231&season_id=132570&game_id=6156287",
           "okkarMegin": "gestir",
-          "andstaedingur": "Keflavík b"
+          "andstaedingur": "Keflavík b",
+          "okkarStig": 67,
+          "andstaedingsStig": 50,
+          "sigur": true
         },
         {
           "leikId": "6156226",
@@ -824,7 +827,7 @@
           "andstaedingur": "Aþena"
         }
       ],
-      "sidastBreytt": "2026-11-24T19:26:32.847Z"
+      "sidastBreytt": "2026-11-28T22:45:19.898Z"
     },
     {
       "slug": "selfoss-u",
@@ -3712,5 +3715,5 @@
       "sidastBreytt": "2026-11-27T18:04:12.079Z"
     }
   ],
-  "sidastBreytt": "2026-11-28T00:34:51.904Z"
+  "sidastBreytt": "2026-11-28T22:52:17.693Z"
 }
