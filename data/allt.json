@@ -3221,14 +3221,17 @@
           "heimaId": "4749736",
           "gestir": "Stjarnan 9.fl.dr.",
           "gestaId": "2499",
-          "urslit": "",
-          "heimaStig": null,
-          "gestaStig": null,
-          "leikinn": false,
+          "urslit": "49 : 86",
+          "heimaStig": 49,
+          "gestaStig": 86,
+          "leikinn": true,
           "vollur": "Laugarvatn",
           "slod": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=197&season_id=132625&game_id=6157000",
           "okkarMegin": "heima",
-          "andstaedingur": "Stjarnan 9.fl.dr."
+          "andstaedingur": "Stjarnan 9.fl.dr.",
+          "okkarStig": 49,
+          "andstaedingsStig": 86,
+          "sigur": false
         },
         {
           "leikId": "6156980",
@@ -3411,7 +3414,7 @@
           "andstaedingur": "Valur 9.fl.dr."
         }
       ],
-      "sidastBreytt": "2026-11-28T00:34:10.265Z"
+      "sidastBreytt": "2026-11-29T16:56:53.625Z"
     },
     {
       "slug": "9-flokkur-drengja-b",
@@ -3715,5 +3718,5 @@
       "sidastBreytt": "2026-11-27T18:04:12.079Z"
     }
   ],
-  "sidastBreytt": "2026-11-28T22:52:17.693Z"
+  "sidastBreytt": "2026-11-29T16:57:34.692Z"
 }
