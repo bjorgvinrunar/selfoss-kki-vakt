@@ -203,14 +203,17 @@
       "heimaId": "4749748",
       "gestir": "Selfoss 11.fl.dr.",
       "gestaId": "4749663",
-      "urslit": "",
-      "heimaStig": null,
-      "gestaStig": null,
-      "leikinn": false,
+      "urslit": "84 : 98",
+      "heimaStig": 84,
+      "gestaStig": 98,
+      "leikinn": true,
       "vollur": "Dalhús",
       "slod": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=195&season_id=132629&game_id=6156388",
       "okkarMegin": "gestir",
-      "andstaedingur": "Fjölnir/Vængir Júpiters 11.fl.dr."
+      "andstaedingur": "Fjölnir/Vængir Júpiters 11.fl.dr.",
+      "okkarStig": 98,
+      "andstaedingsStig": 84,
+      "sigur": true
     },
     {
       "leikId": "6156425",
@@ -411,5 +414,5 @@
       "andstaedingur": "ÍA 11.fl.dr."
     }
   ],
-  "sidastBreytt": "2026-11-23T20:00:55.208Z"
+  "sidastBreytt": "2026-12-02T05:35:11.450Z"
 }

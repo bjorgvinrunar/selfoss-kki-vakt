@@ -398,9 +398,9 @@
         },
         {
           "leikId": "6154050",
-          "dags": "2027-03-12",
-          "timi": "19:15",
-          "iso": "2027-03-12T19:15:00+00:00",
+          "dags": "2027-03-13",
+          "timi": "18:30",
+          "iso": "2027-03-13T18:30:00+00:00",
           "heima": "Selfoss",
           "heimaId": "4695391",
           "gestir": "KFG",
@@ -433,7 +433,7 @@
           "andstaedingur": "KV"
         }
       ],
-      "sidastBreytt": "2026-11-28T00:27:08.509Z"
+      "sidastBreytt": "2026-12-02T05:32:05.413Z"
     },
     {
       "slug": "mfl-kvenna",
@@ -775,8 +775,8 @@
         {
           "leikId": "6156221",
           "dags": "2027-03-13",
-          "timi": "18:00",
-          "iso": "2027-03-13T18:00:00+00:00",
+          "timi": "16:00",
+          "iso": "2027-03-13T16:00:00+00:00",
           "heima": "Selfoss",
           "heimaId": "4765539",
           "gestir": "Keflavík b",
@@ -827,7 +827,7 @@
           "andstaedingur": "Aþena"
         }
       ],
-      "sidastBreytt": "2026-11-28T22:45:19.898Z"
+      "sidastBreytt": "2026-12-02T05:32:50.983Z"
     },
     {
       "slug": "selfoss-u",
@@ -1747,14 +1747,17 @@
           "heimaId": "4749748",
           "gestir": "Selfoss 11.fl.dr.",
           "gestaId": "4749663",
-          "urslit": "",
-          "heimaStig": null,
-          "gestaStig": null,
-          "leikinn": false,
+          "urslit": "84 : 98",
+          "heimaStig": 84,
+          "gestaStig": 98,
+          "leikinn": true,
           "vollur": "Dalhús",
           "slod": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=195&season_id=132629&game_id=6156388",
           "okkarMegin": "gestir",
-          "andstaedingur": "Fjölnir/Vængir Júpiters 11.fl.dr."
+          "andstaedingur": "Fjölnir/Vængir Júpiters 11.fl.dr.",
+          "okkarStig": 98,
+          "andstaedingsStig": 84,
+          "sigur": true
         },
         {
           "leikId": "6156425",
@@ -1955,7 +1958,7 @@
           "andstaedingur": "ÍA 11.fl.dr."
         }
       ],
-      "sidastBreytt": "2026-11-23T20:00:55.208Z"
+      "sidastBreytt": "2026-12-02T05:35:11.450Z"
     },
     {
       "slug": "10-flokkur-stulkna",
@@ -3718,5 +3721,5 @@
       "sidastBreytt": "2026-11-27T18:04:12.079Z"
     }
   ],
-  "sidastBreytt": "2026-11-29T16:57:34.692Z"
+  "sidastBreytt": "2026-12-02T05:39:48.803Z"
 }
