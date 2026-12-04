@@ -2472,14 +2472,17 @@
           "heimaId": "4735179",
           "gestir": "Breiðablik 10.fl.dr.",
           "gestaId": "4749825",
-          "urslit": "",
-          "heimaStig": null,
-          "gestaStig": null,
-          "leikinn": false,
+          "urslit": "57 : 136",
+          "heimaStig": 57,
+          "gestaStig": 136,
+          "leikinn": true,
           "vollur": "Laugarvatn",
           "slod": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=196&season_id=132627&game_id=6157817",
           "okkarMegin": "heima",
-          "andstaedingur": "Breiðablik 10.fl.dr."
+          "andstaedingur": "Breiðablik 10.fl.dr.",
+          "okkarStig": 57,
+          "andstaedingsStig": 136,
+          "sigur": false
         },
         {
           "leikId": "6157820",
@@ -2716,7 +2719,7 @@
           "andstaedingur": "Hamar/Þór Þ. 10.fl.dr."
         }
       ],
-      "sidastBreytt": "2026-11-26T18:19:11.977Z"
+      "sidastBreytt": "2026-12-04T09:56:50.590Z"
     },
     {
       "slug": "9-flokkur-stulkna",
@@ -3721,5 +3724,5 @@
       "sidastBreytt": "2026-11-27T18:04:12.079Z"
     }
   ],
-  "sidastBreytt": "2026-12-02T05:39:48.803Z"
+  "sidastBreytt": "2026-12-04T09:59:01.766Z"
 }
