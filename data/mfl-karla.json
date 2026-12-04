@@ -203,14 +203,17 @@
       "heimaId": "4765322",
       "gestir": "Selfoss",
       "gestaId": "4695391",
-      "urslit": "",
-      "heimaStig": null,
-      "gestaStig": null,
-      "leikinn": false,
+      "urslit": "97 : 119",
+      "heimaStig": 97,
+      "gestaStig": 119,
+      "leikinn": true,
       "vollur": "ÞG Verk höllin",
       "slod": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=191&season_id=132571&game_id=6153984",
       "okkarMegin": "gestir",
-      "andstaedingur": "KFG"
+      "andstaedingur": "KFG",
+      "okkarStig": 119,
+      "andstaedingsStig": 97,
+      "sigur": true
     },
     {
       "leikId": "6153987",
@@ -429,5 +432,5 @@
       "andstaedingur": "KV"
     }
   ],
-  "sidastBreytt": "2026-12-02T05:32:05.413Z"
+  "sidastBreytt": "2026-12-04T23:45:38.076Z"
 }
