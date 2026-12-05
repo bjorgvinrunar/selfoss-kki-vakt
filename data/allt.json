@@ -622,14 +622,17 @@
           "heimaId": "4765539",
           "gestir": "Haukar u",
           "gestaId": "1882",
-          "urslit": "",
-          "heimaStig": null,
-          "gestaStig": null,
-          "leikinn": false,
+          "urslit": "83 : 48",
+          "heimaStig": 83,
+          "gestaStig": 48,
+          "leikinn": true,
           "vollur": "Vallaskóli",
           "slod": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=231&season_id=132570&game_id=6156226",
           "okkarMegin": "heima",
-          "andstaedingur": "Haukar u"
+          "andstaedingur": "Haukar u",
+          "okkarStig": 83,
+          "andstaedingsStig": 48,
+          "sigur": true
         },
         {
           "leikId": "6156228",
@@ -830,7 +833,7 @@
           "andstaedingur": "Aþena"
         }
       ],
-      "sidastBreytt": "2026-12-02T05:32:50.983Z"
+      "sidastBreytt": "2026-12-05T23:01:45.161Z"
     },
     {
       "slug": "selfoss-u",
@@ -3670,5 +3673,5 @@
       "sidastBreytt": "2026-11-27T18:04:12.079Z"
     }
   ],
-  "sidastBreytt": "2026-12-04T23:53:09.299Z"
+  "sidastBreytt": "2026-12-05T23:08:34.807Z"
 }
