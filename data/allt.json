@@ -998,14 +998,17 @@
           "heimaId": "4779077",
           "gestir": "Selfoss u",
           "gestaId": "4772377",
-          "urslit": "",
-          "heimaStig": null,
-          "gestaStig": null,
-          "leikinn": false,
+          "urslit": "89 : 81",
+          "heimaStig": 89,
+          "gestaStig": 81,
+          "leikinn": true,
           "vollur": "Ice Lagoon höllin",
           "slod": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=232&season_id=132677&game_id=6158929",
           "okkarMegin": "gestir",
-          "andstaedingur": "Máni"
+          "andstaedingur": "Máni",
+          "okkarStig": 81,
+          "andstaedingsStig": 89,
+          "sigur": false
         },
         {
           "leikId": "6158924",
@@ -1152,7 +1155,7 @@
           "andstaedingur": "Fylkir"
         }
       ],
-      "sidastBreytt": "2026-11-26T18:15:39.132Z"
+      "sidastBreytt": "2026-12-06T23:12:55.907Z"
     },
     {
       "slug": "12-flokkur-karla",
@@ -3673,5 +3676,5 @@
       "sidastBreytt": "2026-11-27T18:04:12.079Z"
     }
   ],
-  "sidastBreytt": "2026-12-05T23:08:34.807Z"
+  "sidastBreytt": "2026-12-06T23:18:40.630Z"
 }
