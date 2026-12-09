@@ -98,14 +98,17 @@
       "heimaId": "4749796",
       "gestir": "Selfoss 10.fl.st.",
       "gestaId": "4772386",
-      "urslit": "",
-      "heimaStig": null,
-      "gestaStig": null,
-      "leikinn": false,
+      "urslit": "54 : 53",
+      "heimaStig": 54,
+      "gestaStig": 53,
+      "leikinn": true,
       "vollur": "Laugardalshöll",
       "slod": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=193&season_id=132628&game_id=6157613",
       "okkarMegin": "gestir",
-      "andstaedingur": "Ármann 10.fl.st."
+      "andstaedingur": "Ármann 10.fl.st.",
+      "okkarStig": 53,
+      "andstaedingsStig": 54,
+      "sigur": false
     },
     {
       "leikId": "6157622",
@@ -288,5 +291,5 @@
       "andstaedingur": "Keflavík 10.fl.st."
     }
   ],
-  "sidastBreytt": "2026-12-04T16:48:00.633Z"
+  "sidastBreytt": "2026-12-09T02:31:05.457Z"
 }
