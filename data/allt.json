@@ -1344,14 +1344,17 @@
           "heimaId": "4649835",
           "gestir": "Selfoss/Laugdælir 12.fl.kk.",
           "gestaId": "4749665",
-          "urslit": "",
-          "heimaStig": null,
-          "gestaStig": null,
-          "leikinn": false,
+          "urslit": "89 : 77",
+          "heimaStig": 89,
+          "gestaStig": 77,
+          "leikinn": true,
           "vollur": "Glerárskóli",
           "slod": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=192&season_id=132630&game_id=6159752",
           "okkarMegin": "gestir",
-          "andstaedingur": "Þór Ak. 12.fl.kk"
+          "andstaedingur": "Þór Ak. 12.fl.kk",
+          "okkarStig": 77,
+          "andstaedingsStig": 89,
+          "sigur": false
         },
         {
           "leikId": "6159782",
@@ -1552,7 +1555,7 @@
           "andstaedingur": "KR/KV 12.fl.kk."
         }
       ],
-      "sidastBreytt": "2026-11-25T01:22:54.265Z"
+      "sidastBreytt": "2026-12-13T23:38:51.214Z"
     },
     {
       "slug": "11-flokkur-drengja",
@@ -3682,5 +3685,5 @@
       "sidastBreytt": "2026-11-27T18:04:12.079Z"
     }
   ],
-  "sidastBreytt": "2026-12-11T01:23:34.769Z"
+  "sidastBreytt": "2026-12-13T23:43:31.305Z"
 }
