@@ -119,14 +119,17 @@
       "heimaId": "4772386",
       "gestir": "Keflavík 10.fl.st.",
       "gestaId": "4749891",
-      "urslit": "",
-      "heimaStig": null,
-      "gestaStig": null,
-      "leikinn": false,
+      "urslit": "83 : 65",
+      "heimaStig": 83,
+      "gestaStig": 65,
+      "leikinn": true,
       "vollur": "Vallaskóli",
       "slod": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=193&season_id=132628&game_id=6157622",
       "okkarMegin": "heima",
-      "andstaedingur": "Keflavík 10.fl.st."
+      "andstaedingur": "Keflavík 10.fl.st.",
+      "okkarStig": 83,
+      "andstaedingsStig": 65,
+      "sigur": true
     },
     {
       "leikId": "6157618",
@@ -291,5 +294,5 @@
       "andstaedingur": "Keflavík 10.fl.st."
     }
   ],
-  "sidastBreytt": "2026-12-09T02:31:05.457Z"
+  "sidastBreytt": "2026-12-16T03:37:12.787Z"
 }
