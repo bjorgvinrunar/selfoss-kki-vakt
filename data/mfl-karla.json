@@ -245,14 +245,17 @@
       "heimaId": "4695391",
       "gestir": "ÍA",
       "gestaId": "4760778",
-      "urslit": "",
-      "heimaStig": null,
-      "gestaStig": null,
-      "leikinn": false,
+      "urslit": "85 : 96",
+      "heimaStig": 85,
+      "gestaStig": 96,
+      "leikinn": true,
       "vollur": "Vallaskóli",
       "slod": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=191&season_id=132571&game_id=6153997",
       "okkarMegin": "heima",
-      "andstaedingur": "ÍA"
+      "andstaedingur": "ÍA",
+      "okkarStig": 85,
+      "andstaedingsStig": 96,
+      "sigur": false
     },
     {
       "leikId": "6153938",
@@ -435,5 +438,5 @@
       "andstaedingur": "KV"
     }
   ],
-  "sidastBreytt": "2026-12-09T23:11:58.494Z"
+  "sidastBreytt": "2026-12-19T00:23:54.451Z"
 }
